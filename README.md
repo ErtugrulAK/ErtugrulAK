@@ -1,6 +1,6 @@
 # Hi, I'm Ertugrul
 
-Software developer. Some things I've built:
+Some things I've built:
 
 - [Keyframe Character Studio](https://github.com/ErtugrulAK/keyframe-character-studio): a 2D keyframe and motion-design editor in the browser, with OGraf broadcast graphics export.
 - [Task Manager Pro](https://github.com/ErtugrulAK/task-manager-pro): a task management web app with Firebase Auth and Firestore.
