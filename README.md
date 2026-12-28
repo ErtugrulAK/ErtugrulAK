@@ -1,9 +1,3 @@
-# Hi, I'm Ertuğrul 👋
-
-I build web apps and tools, from React front ends to Python and .NET back ends. I'm based in İzmir, Turkey.
-
-Right now I'm working on **Keyframe Studio**, a browser-based 2D motion-design editor for broadcast graphics.
-
 ## Projects
 
 | Project | What it is | Built with |
